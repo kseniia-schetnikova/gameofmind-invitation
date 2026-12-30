@@ -10,11 +10,11 @@
   </style>
 </head>
 <body>
-  <iframe id="invitation" title="Интерактивное приглашение в Игру разума" src="https://hap7b2tzjactm.kimi.page/" allow="autoplay; fullscreen; clipboard-write" allowfullscreen></iframe>
-  <noscript><div class="fallback"><a href="https://hap7b2tzjactm.kimi.page/">Открыть приглашение</a></div></noscript>
+  <iframe id="invitation" title="Интерактивное приглашение в Игру разума" src="https://hap7b2tzjactm.kimi.page/?v=16" allow="autoplay; fullscreen; clipboard-write" allowfullscreen></iframe>
+  <noscript><div class="fallback"><a href="https://hap7b2tzjactm.kimi.page/?v=16">Открыть приглашение</a></div></noscript>
   <script>
     const frame = document.getElementById('invitation');
-    const target = new URL('https://hap7b2tzjactm.kimi.page/');
+    const target = new URL('https://hap7b2tzjactm.kimi.page/?v=16');
     const guest = window.location.href.match(/[?&]guest=([^&#]+)/);
     if (guest) target.searchParams.set('guest', decodeURIComponent(guest[1]));
     target.hash = window.location.hash;
